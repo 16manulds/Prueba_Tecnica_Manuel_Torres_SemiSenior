@@ -1,0 +1,59 @@
+<mat-card>
+  <mat-card-content>Pacientes</mat-card-content>
+  <button mat-raised-button color="primary" (click)="nuevo()">Nuevo Paciente</button>
+  
+  <mat-table [dataSource]="listaPacientes" class="mat-elevation-z8">
+    
+    <ng-container matColumnDef="tipoDocumento">
+      <mat-header-cell *matHeaderCellDef> Tipo Documento </mat-header-cell>
+      <mat-cell *matCellDef="let element"> {{element.tipoDocumento}} </mat-cell>
+    </ng-container>
+
+    <ng-container matColumnDef="documento">
+      <mat-header-cell *matHeaderCellDef> Documento </mat-header-cell>
+      <mat-cell *matCellDef="let element"> {{element.documento}} </mat-cell>
+    </ng-container>
+
+    <ng-container matColumnDef="nombrePaciente">
+      <mat-header-cell *matHeaderCellDef> Nombre </mat-header-cell>
+      <mat-cell *matCellDef="let element"> {{element.nombrePaciente}} </mat-cell>
+    </ng-container>
+
+    <ng-container matColumnDef="fechaNacimiento">
+      <mat-header-cell *matHeaderCellDef> Fecha Nacimiento </mat-header-cell>
+      <mat-cell *matCellDef="let element"> {{element.fechaNacimiento}} </mat-cell>
+    </ng-container>
+
+    <ng-container matColumnDef="correo">
+      <mat-header-cell *matHeaderCellDef> Correo </mat-header-cell>
+      <mat-cell *matCellDef="let element"> {{element.correo}} </mat-cell>
+    </ng-container>
+
+    <ng-container matColumnDef="genero">
+      <mat-header-cell *matHeaderCellDef> Genero </mat-header-cell>
+      <mat-cell *matCellDef="let element"> {{element.genero}} </mat-cell>
+    </ng-container>
+
+    <ng-container matColumnDef="direccion">
+      <mat-header-cell *matHeaderCellDef> Direccion </mat-header-cell>
+      <mat-cell *matCellDef="let element"> {{element.direccion}} </mat-cell>
+    </ng-container>
+
+    <ng-container matColumnDef="telefono">
+      <mat-header-cell *matHeaderCellDef> Telefono </mat-header-cell>
+      <mat-cell *matCellDef="let element"> {{element.telefono}} </mat-cell>
+    </ng-container>
+
+    <ng-container matColumnDef="activo">
+      <mat-header-cell *matHeaderCellDef> Activo </mat-header-cell>
+      <mat-cell *matCellDef="let element"> {{element.activo}} </mat-cell>
+    </ng-container>
+
+    <mat-header-row *matHeaderRowDef="displayedColumns"></mat-header-row>
+    <mat-row *matRowDef="let row; columns: displayedColumns;"></mat-row>
+  </mat-table>
+
+</mat-card>
+
+
+
