@@ -1,3 +1,45 @@
+<form [formGroup]="pacienteForm" (ngSubmit)="guardar()" style="display: flex; flex-direction: column; gap: 12px; max-width: 500px;">
+  <mat-form-field appearance="fill">
+    <mat-label>Tipo de Documento</mat-label>
+    <input matInput type="text" formControlName="tipoDocumento">
+  </mat-form-field>
 
+  <mat-form-field appearance="fill">
+    <mat-label>Documento</mat-label>
+    <input matInput type="text" formControlName="documento">
+  </mat-form-field>
 
+  <mat-form-field appearance="fill">
+    <mat-label>Nombre</mat-label>
+    <input matInput type="text" formControlName="nombrePaciente">
+  </mat-form-field>
 
+  <mat-form-field appearance="fill">
+    <mat-label>Correo</mat-label>
+    <input matInput type="email" formControlName="correo">
+  </mat-form-field>
+
+  <mat-form-field appearance="fill">
+    <mat-label>Género</mat-label>
+    <input matInput type="text" formControlName="genero">
+  </mat-form-field>
+
+  <mat-form-field appearance="fill">
+    <mat-label>Dirección</mat-label>
+    <input matInput type="text" formControlName="direccion">
+  </mat-form-field>
+
+  <mat-form-field appearance="fill">
+    <mat-label>Teléfono</mat-label>
+    <input matInput type="text" formControlName="telefono">
+  </mat-form-field>
+
+  <mat-form-field appearance="fill">
+    <mat-label>Fecha de Nacimiento</mat-label>
+    <input matInput type="date" formControlName="fechaNacimiento">
+  </mat-form-field>
+
+  <mat-checkbox formControlName="activo">Activo</mat-checkbox>
+
+  <button mat-flat-button color="primary" type="submit">Guardar</button>
+</form>
